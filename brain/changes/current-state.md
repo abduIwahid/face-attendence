@@ -1,6 +1,6 @@
 # Current State — Face Attendance System
 
-_Last updated: 2026-11-23 (session 09 — frontend rebuilt from scratch in the Aurora design system, ADR-011: Aurora tokens + Plus Jakarta Sans, landing on the Aurora landing pattern, split-screen /login, dashboard app shell for the teacher area, Aurora form styling on register/verify. Presentation only — no API/lib/logic changes; 35/35 tests untouched. Phase 2 exit check closed by Wadi's phone retest — PRESENT confirmed.)_
+_Last updated: 2026-12-25 (session 10 — README/AGENT docs refreshed to Phases 0–3 state; no code change. Previously: 2026-11-23 session 09 — frontend rebuilt from scratch in the Aurora design system, ADR-011: Aurora tokens + Plus Jakarta Sans, landing on the Aurora landing pattern, split-screen /login, dashboard app shell for the teacher area, Aurora form styling on register/verify. Presentation only — no API/lib/logic changes; 35/35 tests untouched. Phase 2 exit check closed by Wadi's phone retest — PRESENT confirmed.)_
 
 **Phases 0, 1, 2 and 3 are closed.** The full product loop is live: landing → register → verify → teacher log → Excel export, with class settings and student management on the teacher side. What remains: Phase 4 (demo-student seed session + ADR-006 threshold tuning — needs real faces), then production readiness (Phase 5) and final (Phase 6).
 

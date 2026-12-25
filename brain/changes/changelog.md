@@ -2,6 +2,9 @@
 
 _Verified changes only. Format: Change → Reason → Affected Area → Impact → Evidence → Status._
 
+## 2026-12-25
+- **Change:** README.md + AGENT.md refreshed to the real state — live demo now points at face-attendance-ai.vercel.app (the repo homepage), status badge and phase lines say Phases 0–3 complete instead of "Phase 0 placeholder", the nonexistent `npm run seed` script row removed from both files, license line now MIT (LICENSE has existed since Phase 0), stale "Screenshots: TBD" line dropped. → **Reason:** Docs still described the Phase 0 scaffold a month after Phases 0–3 closed. → **Affected Area:** Documentation only; no app code. → **Impact:** Anyone landing on the repo sees the actual product state and only commands that exist in package.json. → **Evidence:** Live demo URL HTTP 200 (title "Face Attendance System") checked 2026-12-25; package.json scripts verified (no seed script); session file `changes/sessions/2026-12-25-01-readme-refresh.md`. → **Status:** Verified.
+
 ## 2026-11-23
 - **Change:** Project brain created (AGENT.md, README.md, .env.example + full /brain documentation set). → **Reason:** Brain-first rule — no code before the brain exists; project approved by Wadi from reel #287 (@codingwithsagar). → **Affected Area:** Documentation only; no app code. → **Impact:** Any agent/human can start Phase 0 with full context. → **Evidence:** Session file `changes/sessions/2026-11-23-01-brain-created.md`; files on disk under `~/workspace/face-attendance/`. → **Status:** Verified.
 

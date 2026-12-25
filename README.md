@@ -4,11 +4,9 @@
 
 Attendance by live selfie + live location. A student marks attendance from their own phone; the record is written **only** when their face matches their registered photo **and** their GPS position is inside the class radius. No paper register, no proxy attendance.
 
-**Live demo:** https://face-attendance-abdu1wahid.vercel.app/ (Phase 0 placeholder — HTTP 200 verified 2026-11-23)
+**Live demo:** https://face-attendance-ai.vercel.app/ (Phases 0–3 complete: register → verify → teacher log → Excel export; Phase 4 demo-seed and threshold tuning remain)
 **Repo:** https://github.com/abduIwahid/face-attendence (repo name carries a typo — "attendence"; rename to `face-attendance` pending)
-**Screenshots:** TBD (add after Phase 3)
-
-![status](https://img.shields.io/badge/status-phase%200%20%E2%80%94%20live%20placeholder-blue)
+![status](https://img.shields.io/badge/status-phases%200%E2%80%933%20complete-blue)
 ![stack](https://img.shields.io/badge/stack-Next.js%20%2B%20Supabase%20%2B%20face--api.js-black)
 
 ## How it works
@@ -52,7 +50,6 @@ Env vars: see `.env.example` and `brain/ENV.md`. Database schema + RLS: `brain/D
 | `npm run build` | Production build |
 | `npm run lint` | Lint |
 | `npm test` | Tests (core feature) |
-| `npm run seed` | Seed demo students + demo class |
 
 ## Stack
 
@@ -68,4 +65,4 @@ Face descriptors are biometric data. Consent at registration, private storage, d
 
 ## License
 
-TBD (needs human decision) — MIT is the default for Wadi's portfolio repos.
+MIT — see [LICENSE](LICENSE).

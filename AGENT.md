@@ -9,7 +9,7 @@
 
 - **Core feature:** live selfie → face match + GPS radius check → attendance row (date, time, match result, distance in m).
 - **Wow factor:** the double check — face AND location together; either one alone can be proxied, both together can't (cheaply).
-- **Current phase:** Phase 0 — brain created, no code yet. Next: setup (see brain/BUILD_PLAN.md).
+- **Current phase:** Phases 0–3 closed (register → verify → teacher log → Excel export live). Next: Phase 4 demo-seed + threshold tuning (see brain/BUILD_PLAN.md).
 
 ## Read first
 1. `brain/00-START-HERE.md`
@@ -29,7 +29,7 @@
 - **Dependency freeze at 75% of budget** — after that, no new packages/services without Wadi's approval.
 - Ask before: adding a dependency, adding a service, changing architecture.
 
-## Commands (once scaffolded — Phase 0)
+## Commands
 | Command | Purpose |
 |---|---|
 | `npm install` | Install dependencies |
@@ -37,7 +37,6 @@
 | `npm run build` | Production build (must pass before deploy) |
 | `npm run lint` | Lint |
 | `npm test` | Automated tests (core feature only) |
-| `npm run seed` | Seed demo data (see brain/DEMO_DATA.md) |
 | `npx vercel --prod` | Deploy to production |
 
 ## Definition of done (any task)
