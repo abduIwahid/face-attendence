@@ -2,6 +2,12 @@
   "name": "face-attendance",
   "version": "0.1.0",
   "private": true,
+  "description": "Face-recognition + live-GPS attendance web app — register with a live photo; attendance marks only when the face matches inside the class radius. Built with Next.js, TypeScript & Supabase.",
+  "author": "Abdul Wahid",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
